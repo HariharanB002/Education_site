@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Available Courses</h2>
+
+<div class="row">
+    {% for c in courses %}
+    <div class="col lg-4 col-md-4 col-12">
+        <div class="card p-3 mb-3">
+            <h4>{{ c.title }}</h4>
+            <p>{{ c.description }}</p>
+            <a href="/download/{{ c.pdf }}" download class="btn btn-primary">Download PDF</a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+
+{% endblock %}

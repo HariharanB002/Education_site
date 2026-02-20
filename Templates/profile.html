@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+
+<form method="POST">
+    <input name="name" value="{{ user.name }}" class="form-control mb-2">
+    <button class="btn btn-success">Update Profile</button>
+</form>
+
+{% endblock %}

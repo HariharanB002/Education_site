@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+
+<form method="POST" enctype="multipart/form-data">
+    <input name="title" class="form-control mb-2" placeholder="Course Title">
+    <textarea name="description" class="form-control mb-2"></textarea>
+    <input type="file" name="pdf" class="form-control mb-2">
+    <button class="btn btn-success">Add Course</button>
+</form>
+
+{% endblock %}

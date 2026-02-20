@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<form method="POST" class="col-md-6 mx-auto">
+    <h3>Register</h3>
+
+    <input type="text" name="name" class="form-control mb-2" placeholder="Enter Name">
+    <input type="email" name="email" class="form-control mb-2" placeholder="Enter Email">
+    <input type="password" name="password" type="password" placeholder="Enter Password" class="form-control mb-2">
+
+    <select name="role" class="form-control mb-2">
+        <option value="teacher">Teacher</option>
+        <option value="student">Student</option>
+    </select>
+
+    <button class="btn btn-primary">Register</button>
+</form>
+
+{% endblock %}

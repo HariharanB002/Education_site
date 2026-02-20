@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Teacher Dashboard</h2>
+
+<a href="/add_course" class="btn btn-primary">Add Course</a>
+
+<h4 class="mt-4">Students</h4>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+    </tr>
+
+    {% for s in students %}
+    <tr>
+        <td>{{ s.name }}</td>
+        <td>{{ s.email }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h4>Courses</h4>
+
+<ul>
+    {% for c in courses %}
+    <li>{{ c.title }}</li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
